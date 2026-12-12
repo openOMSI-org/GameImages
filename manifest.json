@@ -7,6 +7,11 @@
       "size": 160398
     },
     {
+      "name": "bus_tayo.png",
+      "sha256": "5bff26f098cd8a72344328b35d62a8e6f6de3de8ec29fef7f254d03c8fe951a0",
+      "size": 82886
+    },
+    {
       "name": "maniek501.png",
       "sha256": "366d5b1d8c998b5d3632c919ca63379ad76d04b6dc31ac9e7f426d2d4afab4f4",
       "size": 86486
@@ -27,7 +32,7 @@
       "size": 255602
     },
     {
-      "name": "solaris_1261 image.png",
+      "name": "solaris_1261.png",
       "sha256": "c07730f125500ec1ad0d78d71fadde377e856ad7a214277e1def7a22805e24b0",
       "size": 208506
     },
