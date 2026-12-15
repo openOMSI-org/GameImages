@@ -2,6 +2,16 @@
   "version": 1,
   "photos": [
     {
+      "name": "BusSimulatorChannel.png",
+      "sha256": "8fb9452f7b7d7da246f588c67f175cd72ed59ec2cb4cc66d2bb7d2a1ceac05ba",
+      "size": 316982
+    },
+    {
+      "name": "BusSimulatorChannel_1.png",
+      "sha256": "85750ce8a999da337eeeda1019b97c809122c100839bc2fd40c5cf27b770db86",
+      "size": 307116
+    },
+    {
       "name": "_.alfa.png",
       "sha256": "fc1da5a6f18f17e599c560c6520fb3c78d60838b59150a93d46acc164cb5ecdc",
       "size": 160398
