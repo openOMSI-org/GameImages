@@ -32,6 +32,11 @@
       "size": 82886
     },
     {
+      "name": "kanamedisc.png",
+      "sha256": "3935167c7732226f1f983c236775385d3d7d4ab6ea7329087f95338dcf629e79",
+      "size": 128078
+    },
+    {
       "name": "kirkursed.png",
       "sha256": "af119c744948732cf6cde5a2a68e764731c0610ec3192638d8a691a144c006ee",
       "size": 289868
@@ -55,6 +60,11 @@
       "name": "mikedyson__1.png",
       "sha256": "76c4612f4d2cd84c13f042da44add546c8282afd9a2d3c4608bb2256ab298cfe",
       "size": 100638
+    },
+    {
+      "name": "mucveeer.png",
+      "sha256": "8f79a7f90a190342a48d75bbdde806c4222abf834c548a641d05fde38d72850e",
+      "size": 204412
     },
     {
       "name": "notleafster.png",
